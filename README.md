@@ -65,7 +65,12 @@ I actively contribute to scientific research and academic publications in artifi
 ---
 
 <p align="center">
-  <em>Passionate about technology, committed to innovation, and driven by continuous learning and collaboration.</em>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1500&color=64748B&center=true&vCenter=true&width=550&height=50&lines=Analyze.+Develop.+Innovate.;Learn.+Research.+Collaborate." alt="Professional motto"/>
 </p>
+
+<p align="center">
+  <em>💡 Passionate about technology, committed to innovation, and driven by continuous learning and collaboration. 🚀</em>
+</p>
+
 
 
