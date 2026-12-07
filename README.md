@@ -6,7 +6,7 @@ Functional Analysis · Data Analytics · Software Development & AI
 </h3>
 
 <p align="center">
-  Bachelor's Degree in Software Engineering | UNMSM | Peru
+  Software Engineering | UNMSM | Peru
 </p>
 
 <p align="center">
